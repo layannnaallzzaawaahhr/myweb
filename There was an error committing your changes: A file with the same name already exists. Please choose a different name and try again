@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عسل نشمي | Nashmi Honey</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fffaf0;
+            color: #49321b;
+            text-align: center;
+        }
+
+        header {
+            background-color: #6b431c;
+            color: white;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 38px;
+        }
+
+        nav {
+            background-color: #e6b84a;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #49321b;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 35px 20px;
+        }
+
+        .hero {
+            background-color: #f5e2b8;
+        }
+
+        .hero img {
+            width: 80%;
+            max-width: 450px;
+            border-radius: 15px;
+        }
+
+        .product {
+            background: white;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 500px;
+            border-radius: 15px;
+        }
+
+        footer {
+            background-color: #6b431c;
+            color: white;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nashmi Honey</h1>
+    <p>عسل نشمي الطبيعي</p>
+</header>
+
+<nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#about">من نحن</a>
+    <a href="#products">منتجاتنا</a>
+    <a href="#contact">تواصل معنا</a>
+</nav>
+
+<section class="hero" id="home">
+    <h2>طبيعة الأردن في كل قطرة</h2>
+    <p>عسل طبيعي من أزهار الجبال الأردنية.</p>
+    <img src="Floating Honey Jar in Tropical Garden.png"
+         alt="عسل نشمي">
+</section>
+
+<section id="about">
+    <h2>من نحن؟</h2>
+    <p>
+        عسل نشمي هو عسل طبيعي، نحرص فيه على تقديم
+        جودة مميزة ونكهة مستمدة من الطبيعة الأردنية.
+    </p>
+    <p>
+        نترك النحل يتنقل بحرية بين أزهار الجبال
+        والنباتات الطبيعية.
+    </p>
+</section>
+
+<section id="products">
+    <h2>منتجاتنا</h2>
+
+    <div class="product">
+        <h3>العسل الطبيعي</h3>
+        <p>عسل طبيعي من أزهار الطبيعة الأردنية.</p>
+    </div>
+
+    <div class="product">
+        <h3>العكبر (Propolis)</h3>
+        <p>منتج طبيعي آخر من منتجات النحل.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>تواصل معنا</h2>
+    <p>يسعدنا اهتمامكم بعسل نشمي.</p>
+</section>
+
+<footer>
+    <p>© 2026 Nashmi Honey</p>
+</footer>
+
+</body>
+</html>
